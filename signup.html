@@ -1,0 +1,22 @@
+<div class="card login-card shadow-lg p-4 rounded-4">
+  <h1 class="text-center text-primary mb-3 fw-bold">Join GoTravel</h1>
+  <p class="text-center text-muted mb-4">Create your account to start traveling</p>
+
+  <form onsubmit="return validateRegistration()">
+    <div class="mb-3">
+      <input type="text" id="newUsername" class="form-control rounded-pill p-3" placeholder="Username" required>
+    </div>
+    <div class="mb-3">
+      <input type="email" id="email" class="form-control rounded-pill p-3" placeholder="Email" required>
+    </div>
+    <div class="mb-3">
+      <input type="password" id="newPassword" class="form-control rounded-pill p-3" placeholder="Password" required>
+    </div>
+        <button type="submit" class="btn btn-gradient w-100 rounded-pill p-3 fw-bold">Sign up</button>
+  </form>
+
+  <p class="text-center text-muted mt-3 small">
+    Don't have an account? 
+    <a href="#" data-bs-toggle="modal" data-bs-target="#signUpModal" class="text-primary text-decoration-none fw-bold">Sign up</a>
+</p>
+</div>
